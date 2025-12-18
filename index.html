@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal House</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <header class="header">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <h1 class="logo-title">Animal House</h1>
+                <p class="logo-subtitle">Shelter for pets</p>
+            </a>
+
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="#about">About the shelter</a></li>
+                    <li class="dropdown">
+                        <a href="#">Our pets</a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Dogs</a></li>
+                            <li><a href="#">Cats</a></li>
+                            <li><a href="#">Others</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Help the shelter</a></li>
+                    <li><a href="#">Contacts</a></li>
+                </ul>
+            </nav>
+
+            <label for="menu-toggle" class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </label>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>Not only people need a house</h1>
+                    <p>
+                        We offer to give a chance to a little and nice puppy
+                        with an extremely wide and open heart. He or she will
+                        love you more than anybody else in the world, you will see!
+                    </p>
+                    <a href="#" class="button-primary">Make a friend</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-dog.png" alt="A cute dachshund puppy">
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="images/about-pets.png" alt="Cat and dog sitting together">
+                </div>
+                <div class="about-content">
+                    <h2>About the shelter<br>"Animal House"</h2>
+                    <p>
+                        Currently we have 121 dogs and 342 cats on our hands and
+                        statistics show that only 20% of them will find a family. The
+                        others will continue to live with us and will be waiting for a lucky
+                        chance to become dearly loved.
+                    </p>
+                    <p>
+                        We feed our wards with the best food and make sure that they
+                        do not get sick, feel comfortable (including psychologically) and
+                        well. We are supported by 87 volunteers and 28 employees of
+                        various skill levels. About 12% of the animals are taken by the
+                        shelter staff. Taking care of the animals, they become attached
+                        to the pets and would hardly ever leave them alone.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-hero">
+            <video autoplay muted loop class="hero-video">
+                <source src="video/hero-video.mp4" />
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <h2>Ми даруємо шанс на нове життя</h2>
+                <p>Подивіться коротке відео про те, як ми допомагаємо тваринам щодня.</p>
+                <a href="#contacts" class="hero-button">Зробити внесок</a>
+            </div>
+        </section>
+
+        <section class="pets-grid">
+            <div class="pet-card">
+                <img src="images/pets-katrine.png" alt="Pet named Katrine">
+                <h3>Katrine</h3>
+
+                <input type="checkbox" id="pet-1" class="toggle-info">
+
+                <label for="pet-1" class="button-secondary">Learn more</label>
+
+                <div class="pet-details">
+                    <div class="info-row">
+                        <div class="col">
+                            <span class="label">Age</span>
+                            <span class="value">2 yr</span>
+                        </div>
+                        <div class="col">
+                            <span class="label">Breed</span>
+                            <span class="value">British</span>
+                        </div>
+                        <div class="col">
+                            <span class="label">Sex</span>
+                            <span class="value">Fem</span>
+                        </div>
+                        <div class="col price-col">
+                            <span class="label">Price</span>
+                            <span class="value">$10.99</span>
+                        </div>
+                    </div>
+
+                    <label for="pet-1" class="btn-buy">Buy</label>
+                </div>
+            </div>
+
+            <div class="pet-card">
+                <img src="images/pets-jennifer.png" alt="Pet named Jennifer">
+                <h3>Jennifer</h3>
+
+                <input type="checkbox" id="pet-2" class="toggle-info">
+                <label for="pet-2" class="button-secondary">Learn more</label>
+
+                <div class="pet-details">
+                    <div class="info-row">
+                        <div class="col"><span class="label">Age</span><span class="value">1 yr</span></div>
+                        <div class="col"><span class="label">Breed</span><span class="value">Labrador</span></div>
+                        <div class="col"><span class="label">Sex</span><span class="value">Fem</span></div>
+                        <div class="col price-col"><span class="label">Price</span><span class="value">$14.99</span>
+                        </div>
+                    </div>
+                    <label for="pet-2" class="btn-buy">Buy</label>
+                </div>
+            </div>
+
+            <div class="pet-card">
+                <img src="images/pets-woody.png" alt="Pet named Woody">
+                <h3>Woody</h3>
+
+                <input type="checkbox" id="pet-3" class="toggle-info">
+                <label for="pet-3" class="button-secondary">Learn more</label>
+
+                <div class="pet-details">
+                    <div class="info-row">
+                        <div class="col"><span class="label">Age</span><span class="value">3 yr</span></div>
+                        <div class="col"><span class="label">Breed</span><span class="value">Golden</span></div>
+                        <div class="col"><span class="label">Sex</span><span class="value">Male</span></div>
+                        <div class="col price-col"><span class="label">Price</span><span class="value">$18.99</span>
+                        </div>
+                    </div>
+                    <label for="pet-3" class="btn-buy">Buy</label>
+                </div>
+            </div>
+        </section>
+
+        <section class="help">
+            <div class="container">
+                <h2>How you can help our shelter</h2>
+                <div class="help-grid">
+
+                    <div class="help-item">
+                        <img src="images/icon-pet-food.svg" alt="Pet food icon">
+                        <p>Pet food</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-transportation.svg" alt="Transportation icon">
+                        <p>Transportation</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-toys.svg" alt="Toys icon">
+                        <p>Toys</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-bowls-and-cups.svg" alt="Bowls and cups icon">
+                        <p>Bowls and cups</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-shampoos.svg" alt="Shampoos icon">
+                        <p>Shampoos</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-vitamins.svg" alt="Vitamins icon">
+                        <p>Vitamins</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-medicines.svg" alt="Medicines icon">
+                        <p>Medicines</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-collars-leashes.svg" alt="Collars / leashes icon">
+                        <p>Collars / leashes</p>
+                    </div>
+
+                    <div class="help-item">
+                        <img src="images/icon-sleeping-area.svg" alt="Sleeping areas icon">
+                        <p>Sleeping areas</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="donation">
+            <div class="container donation-container">
+                <div class="donation-image">
+                    <img src="images/donation-dog.png" alt="A fluffy golden puppy">
+                </div>
+                <div class="donation-content">
+                    <h2>You can also make a donation</h2>
+                    <p>Name of the bank to which you can turn</p>
+                    <a href="#" class="button-primary-outline">4441-1110-1111-1111</a>
+                    <p class="donation-subtext">
+                        Legal information and lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Maecenas a ipsum at libero sagittis dignissim sed ac diam.
+                        Praesent ultrices maximus tortor et vulputate.
+                        Interdum et malesuada fames ac ante ipsum primis in faucibus.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container newsletter-container">
+                <h2>Keep me up to date!</h2>
+                <p>
+                    I want to know the latest news and the quick, simple actions I can
+                    take to help animals each week.
+                </p>
+                <a href="#" class="button-blue">Learn More</a>
+            </div>
+        </section>
+
+        <section id="contacts" class="contact-section">
+            <h2 class="contact-main-title">Контакти</h2>
+            <div class="contact-container">
+                <div class="contact-form-wrapper">
+                    <h3 class="form-title">Записатись до спеціаліста онлайн</h3>
+                    <p class="form-subtitle">Залишите заявку і ми вам зателефонуємо</p>
+
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Як вас звати?" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Ваша електронна адреса" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" placeholder="Зручний для вас час" />
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label for="agree">I consent to data processing</label>
+                            <input type="checkbox" id="agree" name="agree" />
+                        </div>
+
+                        <button type="submit" class="submit-button">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-contacts">
+                <h3>For questions<br>and suggestions</h3>
+                <div class="contact-item">
+                    <img src="images/icon-email.svg" alt="Email icon">
+                    <a href="mailto:23456789@gmail.com">23456789@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <img src="images/icon-phone.svg" alt="Phone icon">
+                    <a href="tel:+09090909090">090 909 09090</a>
+                </div>
+            </div>
+            <div class="footer-visit">
+                <h3>We are waiting<br>for your visit</h3>
+                <div class="contact-item">
+                    <img src="images/icon-marker.svg" alt="Location icon">
+                    <p>12 Africa Rd</p>
+                </div>
+                <div class="contact-item">
+                    <img src="images/icon-marker.svg" alt="Location icon">
+                    <p>13 Africa Rd</p>
+                </div>
+            </div>
+            <div class="footer-image">
+                <img src="images/footer-puppy.png" alt="Dog waving paw">
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
